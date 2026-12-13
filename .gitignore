@@ -1,0 +1,17 @@
+# Large datasets
+train_invoices_processed.csv
+test_invoices_processed.csv
+
+# Large generated details
+invoice_aging/unpaid_invoice_aging_details.csv
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
